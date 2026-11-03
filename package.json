@@ -32,5 +32,6 @@
     "dev": "astro dev",
     "preview": "astro build && wrangler dev"
   },
-  "type": "module"
+  "type": "module",
+  "packageManager": "pnpm@10.26.2"
 }

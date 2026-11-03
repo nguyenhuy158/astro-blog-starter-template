@@ -1,0 +1,15 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # pnpm check: astro build + tsc + wrangler dry-run
+  check:
+    uses: nguyenhuy158/kit/.github/workflows/check.yml@v0.1.0
